@@ -1,67 +1,86 @@
+<p align="center"><img src="docs/banner.png" alt="Kyndrel: a video and music player that opens what mpv opens, on every screen"></p>
+
+<p align="center">
+  <a href="https://github.com/xScropy/kyndrel/releases/latest"><img src="https://img.shields.io/github/v/release/xScropy/kyndrel?style=flat-square&label=release" alt="Latest release"></a>
+  <a href="https://github.com/xScropy/kyndrel/releases"><img src="https://img.shields.io/github/downloads/xScropy/kyndrel/total?style=flat-square" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-444?style=flat-square" alt="Platform: Windows, macOS, Linux, Android">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-444?style=flat-square" alt="License: GPL-3.0"></a>
+  <a href="https://github.com/xScropy/kyndrel"><img src="https://img.shields.io/github/stars/xScropy/kyndrel?style=flat-square" alt="Stars"></a>
+</p>
+
+<p align="center">
+  <a href="#install">Download</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#keyboard">Shortcuts</a> ·
+  <a href="#build">Build</a> ·
+  <a href="README.ar.md">العربية</a>
+</p>
+
 # Kyndrel
 
-A video player for Windows, macOS, Linux and Android, built on **libmpv**
-(via [media_kit](https://github.com/media-kit/media-kit)) with a dark,
-orange-accented Flutter interface.
-
-![Kyndrel playing a film](docs/screenshots/player.png)
-
-| | |
-|---|---|
-| ![Subtitles and audio panel](docs/screenshots/subtitles-panel.png) | ![Start screen with recent files](docs/screenshots/start.png) |
-| ![Settings](docs/screenshots/settings.png) | ![Arabic, right-to-left](docs/screenshots/arabic-rtl.png) |
+mpv plays almost anything, but it expects you to like config files. Kyndrel puts its engine, **libmpv**, behind an interface you can use from the first minute, with the same app on your computer and your phone.
 
 ## Features
 
-**Library and music** (1.2)
-- Videos and Music sections: your folders with thumbnails, length,
-  resolution, progress and NEW; songs, albums, artists; search and sort.
-- A music player with a turning record, the cover art and waves that move
-  with the music, and a mini player while you browse.
-- The seek bar shows the scene under your finger at once, from frames
-  prepared in advance.
+**Watch**
+- Plays what mpv plays (MP4, MKV, AVI, WebM, HEVC, AV1, 10-bit, HDR10, HLS, DASH…) with hardware decoding.
+- Volume boost up to **500 %**, a 10-band equaliser, night mode and stereo downmix that keeps the dialogue.
+- Speed with pitch correction, chapters, A-B loop, frame stepping, zoom and rotate.
+- A sleep timer that can stop at the end of the episode.
 
-**Playback**
-- Plays what mpv plays (MP4, MKV, AVI, WebM, HEVC, AV1, 10-bit, HDR10,
-  HLS, DASH…) with hardware decoding (`hwdec=auto-safe`).
-- Volume up to **400 %** with a limiter above 100 %. Speed 0.5–2× (any
-  0.1–4×) with pitch correction.
-- Sleep timer: a duration, end of episode or end of next episode, with
-  fade-out.
-- Chapters, A-B loop and frame stepping. Fit, fill, stretch, aspect
-  overrides, zoom and rotate.
-- Picture quality presets with an optional sharpen shader, a
-  hardware-decoder choice and HDR tone mapping. Audio normalisation and a
-  10-band equaliser.
+**Watch together**
+- Start a room, send the invite, and play, pause and seeking stay in step for everyone, with a chat.
 
-**Subtitles**
-- Embedded, image (PGS/VobSub) and external tracks. Files like
-  `Film.en.srt` next to the video load automatically.
-- Sync offset, dual subtitles, and styling with a live preview.
-- OpenSubtitles search and download.
-- Translation to another language through Claude, DeepL or Google.
+**Subtitles that just work**
+- `Film.en.srt` next to the video loads by itself. Image subtitles (PGS, VobSub) work too.
+- Search online, show two languages at once, fix the timing and style them with a live preview.
+- Old encodings such as Windows-1256 show correctly.
+- Translate to another language through Claude, DeepL or Google.
 
-**Library**
-- Resume where you left off, history with thumbnails, and "continue
-  watching".
-- Queue with shuffle and repeat. Opening an episode queues the rest of
-  its season.
-- Folder playlists. Titles and posters from TMDB (optional API key).
+**A library, not a file dialog**
+- Continue watching, recently added, folders with thumbnails, and what is new.
+- Songs, albums and artists, with a music player and a mini player.
+- Opening an episode queues the rest of its season.
 
-**More**
-- Network streams and WebDAV shares, with login headers.
-- Downloads via yt-dlp.
-- Casting to Chromecast and DLNA (beta).
-- Picture-in-picture.
-- Media keys and the OS media controls (MPRIS, SMTC, Now Playing).
-- Lua/JavaScript mpv user scripts.
+**Everything else**
+- Network streams, WebDAV shares, downloads via yt-dlp, and casting to Chromecast and DLNA (beta).
+- Picture-in-picture, media keys and the system's media controls.
+- Every shortcut can be changed. Lua and JavaScript mpv scripts run as they are.
+- English and Arabic, keyboard and screen-reader accessible.
 
-**App**
-- Frameless window. Every shortcut can be rebound.
-- English and Arabic (right-to-left).
-- Keyboard and screen-reader accessible.
-- Installers and an update check.
-- A log viewer, plus an opt-in offer to report a crash on GitHub.
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/home.png" alt="Home on a computer">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/phone-home.png" alt="Home on a phone" width="250">
+  <img src="docs/screenshots/phone-videos.png" alt="A folder of videos" width="250">
+  <img src="docs/screenshots/phone-music.png" alt="Songs" width="250">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/subtitles-panel.png" alt="Subtitles and audio, over a test clip"><br><sub>Subtitles and audio, over a test clip</sub></td>
+    <td width="50%"><img src="docs/screenshots/settings.png" alt="Settings"><br><sub>Settings</sub></td>
+  </tr>
+</table>
+
+## Install
+
+Download the file for your system from the [latest release](https://github.com/xScropy/kyndrel/releases/latest):
+
+| System | File |
+|---|---|
+| **Windows** 64-bit | `windows-x64-setup.exe` |
+| **macOS** | `macos-universal.dmg` |
+| **Debian 12+, Ubuntu 23.04+** | `amd64.deb` |
+| **Other Linux** | `x86_64.AppImage` |
+| **Android 7+** | `android-arm64-v8a.apk` for most phones, or `android-universal.apk` if unsure |
+
+More detail in [packaging](docs/packaging.md) and [Android](docs/android.md).
 
 ## Keyboard
 
@@ -83,16 +102,6 @@ Every shortcut can be changed in Settings › Shortcuts.
 
 Mouse: click to play/pause, scroll to change volume, right-click for a menu.
 Touch: tap to show the controls, drag sideways to seek.
-
-## Install
-
-Download the installer for your system from
-[Releases](https://github.com/xScropy/kyndrel/releases): the Windows setup,
-the macOS DMG, the `.deb` (Debian 12+ / Ubuntu 23.04+), the AppImage, or
-an Android APK (Android 7.0+). See [docs/packaging.md](docs/packaging.md)
-and, for phones, [docs/android.md](docs/android.md): gestures for
-brightness, volume and seeking with a scene preview, the media
-notification, background audio and picture-in-picture.
 
 ## Build
 
@@ -148,6 +157,12 @@ platform when `packaging/` changes. More docs:
   Advanced.
 - **"Can't play this file".** The error screen shows mpv's reason and has
   a button to copy the log.
+
+## Contributing
+
+Bug reports and ideas are welcome in [Issues](https://github.com/xScropy/kyndrel/issues). For code, open a pull request that does one thing and says how you tested it.
+
+If this is useful to you, a star helps other people find it.
 
 ## Licence
 
