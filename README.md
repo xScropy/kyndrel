@@ -23,50 +23,80 @@ mpv plays almost anything, but it expects you to like config files. Kyndrel puts
 
 ## Features
 
-**Watch**
-- Plays what mpv plays (MP4, MKV, AVI, WebM, HEVC, AV1, 10-bit, HDR10, HLS, DASH…) with hardware decoding.
-- Volume boost up to **500 %**, a 10-band equaliser, night mode and stereo downmix that keeps the dialogue.
-- Speed with pitch correction, chapters, A-B loop, frame stepping, zoom and rotate.
-- A sleep timer that can stop at the end of the episode.
+### Playback
+- Plays what mpv plays: MP4, MKV, AVI, WebM, HEVC, AV1, 10-bit, HDR10, HLS, DASH and more. Switch between hardware and software decoding while watching.
+- Hover the timeline to see a preview, and jump to an exact time. Files remember their position, tracks and settings.
+- Speed with pitch correction, frame stepping, chapters, A-B loop, bookmarks, zoom and rotate. Hold for 2×.
+- Save an A-B loop as a clip or a GIF, and take screenshots.
+- **Skip intro** and **Next episode**. Opening an episode queues the rest of its season.
+- Sleep timer that can stop at the end of the episode.
 
-**Watch together**
-- Start a room, send the invite, and play, pause and seeking stay in step for everyone, with a chat.
+### Sound
+- Volume boost up to **500 %**, a 10-band equaliser and a night mode that evens out loud and quiet scenes.
+- Stereo downmix that keeps the dialogue, and a choice of output device.
 
-**Subtitles that just work**
-- `Film.en.srt` next to the video loads by itself. Image subtitles (PGS, VobSub) work too.
-- Search online, show two languages at once, fix the timing and style them with a live preview.
+### Subtitles
+- `Film.en.srt` next to the video loads by itself. Image subtitles (PGS, VobSub) and subtitles inside ZIP files work too.
+- Search OpenSubtitles and SubDL, and show two languages at once.
+- Fix the timing or the frame rate, hide sound descriptions, and style the text with a live preview.
 - Old encodings such as Windows-1256 show correctly.
 - Translate to another language through Claude, DeepL or Google.
 
-**A library, not a file dialog**
-- Continue watching, recently added, folders with thumbnails, and what is new.
-- Songs, albums and artists, with a music player and a mini player.
-- Opening an episode queues the rest of its season.
+### Watch together
+- Start a room and send the invite. Play, pause and seeking stay in step for everyone, with a chat.
+- Works directly on the same Wi-Fi. For friends elsewhere, an optional relay runs on your own Cloudflare account.
 
-**Everything else**
-- Network streams, WebDAV shares, downloads via yt-dlp, and casting to Chromecast and DLNA (beta).
-- Picture-in-picture, media keys and the system's media controls.
-- Every shortcut can be changed. Lua and JavaScript mpv scripts run as they are.
-- English and Arabic, keyboard and screen-reader accessible.
+### Library
+- Continue watching, recently added, and folders with thumbnails, as a list, a grid or compact rows.
+- Filters, playlists, and folders you can pin, hide or lock behind a PIN.
+- Titles and posters from TMDB, if you add a key.
+- **Music**: songs, albums, artists and folders, a player with a turning record and moving waves, and a mini player.
+
+### Network
+- Open a link, or browse WebDAV, FTP, SFTP and SMB shares.
+- Download through yt-dlp.
+- Cast to Chromecast and DLNA. This is a beta and has not been tested on real devices yet.
+
+### On your phone
+- Swipe for brightness, volume and seeking, pinch to zoom, double-tap to skip, and lock the screen.
+- Picture-in-picture, and sound that goes on with the screen off.
+
+### Make it yours
+- A pure-black theme for OLED screens, and a seek bar in four looks (flat, glass, pinstripe, rainbow) and any colour.
+- Every shortcut can be changed, and a command box finds any action.
+- Lua and JavaScript mpv scripts run as they are.
+- Incognito mode, a clock in full screen, and playback stats.
+- English and Arabic, with keyboard and screen-reader support.
 
 ## Screenshots
 
-<p align="center">
-  <img src="docs/screenshots/home.png" alt="Home on a computer">
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/phone-home.png" alt="Home on a phone" width="250">
-  <img src="docs/screenshots/phone-videos.png" alt="A folder of videos" width="250">
-  <img src="docs/screenshots/phone-music.png" alt="Songs" width="250">
-</p>
+<p align="center"><img src="docs/screenshots/home.png" alt="Home on a computer"></p>
 
 <table>
   <tr>
+    <td width="50%"><img src="docs/screenshots/music-player.png" alt="The music player"><br><sub>The music player</sub></td>
     <td width="50%"><img src="docs/screenshots/subtitles-panel.png" alt="Subtitles and audio, over a test clip"><br><sub>Subtitles and audio, over a test clip</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/seek-bar-styles.png" alt="Seek bar looks"><br><sub>Seek bar looks</sub></td>
+    <td width="50%"><img src="docs/screenshots/speed-and-sleep.png" alt="Speed and sleep timer"><br><sub>Speed and sleep timer</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/music-library.png" alt="Songs, albums and artists"><br><sub>Songs, albums and artists</sub></td>
     <td width="50%"><img src="docs/screenshots/settings.png" alt="Settings"><br><sub>Settings</sub></td>
   </tr>
 </table>
+
+**On a phone**
+
+<p align="center">
+  <img src="docs/screenshots/phone-home.png" alt="Home on a phone" width="200">
+  <img src="docs/screenshots/phone-videos.png" alt="A folder of videos" width="200">
+  <img src="docs/screenshots/phone-music-player.png" alt="The music player on a phone" width="200">
+  <img src="docs/screenshots/phone-gestures.png" alt="Gesture settings" width="200">
+</p>
+
+<p align="center"><sub>Screens show sample data.</sub></p>
 
 ## Install
 
