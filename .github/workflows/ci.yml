@@ -82,6 +82,7 @@ jobs:
       - run: scripts/make_test_media.sh
       - run: scripts/measure_perf.sh linux build/linux/x64/release/bundle/kyndrel
 
+  build-windows:
     runs-on: windows-latest
     needs: analyze-test
     steps:
